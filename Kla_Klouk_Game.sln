@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33205.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kla_Klouk_Game", "Kla_Klouk_Game\Kla_Klouk_Game.csproj", "{B52BE393-E51E-4414-9302-C947AC3D5067}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B52BE393-E51E-4414-9302-C947AC3D5067}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B52BE393-E51E-4414-9302-C947AC3D5067}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B52BE393-E51E-4414-9302-C947AC3D5067}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B52BE393-E51E-4414-9302-C947AC3D5067}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6D189F2A-F5B0-4EEC-A756-580B0AABDB8E}
+	EndGlobalSection
+EndGlobal
